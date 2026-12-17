@@ -89,8 +89,8 @@ def extend_box(x, y, w, h, scale):
 msg_=""
 while True:
     gc.collect()
-    # print("mem free:",gc.mem_free())
-    # print("heap free:",utils.heap_free())
+
+
     clock.tick()
     img = sensor.snapshot()
     kpu.run_with_output(img)
@@ -122,16 +122,16 @@ while True:
                 if max_score > THRESHOLD:
                     img.draw_string(0, 195, "Face ID %d, score %2.1f" % (index + 1, max_score), color=(0, 255, 0), scale=2)
                     recog_flag = True
-                    # if index == 0:
-                    #     img.draw_string(0, 195, "zhangsan, score:%2.1f" %(max_score), color=(0, 255, 0), scale=2)
-                    # elif index == 1:
-                    #     img.draw_string(0, 195, "lisi, score:%2.1f" %(max_score), color=(0, 255, 0), scale=2)
-                    # elif index == 2:
-                    #     img.draw_string(0, 195, "wangwu, score:%2.1f" %(max_score), color=(0, 255, 0), scale=2)
-                    # elif index == 3:
-                    #     img.draw_string(0, 195, "zhaoliu, score:%2.1f" %(max_score), color=(0, 255, 0), scale=2)
-                    # else:
-                    #     img.draw_string(0, 195, "persion:%d,score:%2.1f" %(index, max_score), color=(0, 255, 0), scale=2)
+
+
+
+
+
+
+
+
+
+
                 else:
                     img.draw_string(0, 195, "unregistered,score:%2.1f" %(max_score), color=(255, 0, 0), scale=2)
             del scores

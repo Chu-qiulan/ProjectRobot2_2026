@@ -18,7 +18,7 @@ class RobotTests(unittest.TestCase):
             display=SimpleNamespace(show=digits.append),
             sleep=Mock(),
         )
-        # The mock button runs out of presses after the third loop.
+
         with patch.dict(sys.modules, {"microbit": board}):
             with self.assertRaises(StopIteration):
                 runpy.run_path(str(ROOT / "Task 1 - LED Display/microbit_display.py"))
