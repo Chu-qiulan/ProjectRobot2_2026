@@ -8,6 +8,6 @@
 | 2. Face recognition | [The K210 shows ID 2 and the board shows 2.](../Images/recognition.jpg) | Record both people taking turns in one shot. |
 | 3. Hashing | [The LCD shows the hash status.](../Images/hash.jpg) The recording lacks the full serial output. | Capture the LCD and serial output together using test data. |
 
-I estimated the nightly counts in the [burndown](Sprint%20Backlog%20and%20Burndown.xlsx) after the demo. The file times tell me when I had the clips, but not how many tasks were still open each night.
+The [burndown](Sprint%20Backlog%20and%20Burndown.xlsx) shows 13 tasks at kickoff, then 11, 5 and 0 left after each sprint. I finished 2 tasks in Sprint 1, 6 in Sprint 2 and 5 in Sprint 3. The Estimated column keeps my earlier estimates for comparison.
 
-Next time I'll note the remaining tasks when I stop for the night and save each test clip under its story ID.
+Next time I’ll save each test clip under its story ID.
