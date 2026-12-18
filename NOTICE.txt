@@ -1,6 +1,0 @@
-The K210 main.py in Tasks 2 and 3 is the same program used on the car.
-It is adapted from Yahboom's Tiny:bit Pro example 2.8_face_recog.py.
-https://www.yahboom.net/study/Tinybit-Pro/7724/
-
-The original firmware and KPU models come with the kit. Keep the KPU folder
-on the TF card. The model files are not included in this repository.
